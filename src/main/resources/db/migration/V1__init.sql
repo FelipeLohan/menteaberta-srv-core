@@ -1,0 +1,2 @@
+-- Baseline do schema menteaberta-srv-core
+-- Entidades de domínio serão adicionadas em migrações subsequentes.
